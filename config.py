@@ -19,7 +19,7 @@ load_dotenv(BASE_DIR / ".env")
 # =============================================================================
 LLM_PROVIDER = os.getenv("LLM_PROVIDER", "gemini").lower()
 LLM_API_KEY = os.getenv("LLM_API_KEY", "")
-LLM_MODEL = os.getenv("LLM_MODEL", "gemini-2.0-flash")
+LLM_MODEL = os.getenv("LLM_MODEL", "gemini-3.8-flash")
 LLM_API_BASE = os.getenv("LLM_API_BASE", "https://generativelanguage.googleapis.com/v1beta/openai/")
 
 # Modo de ejecución: "real" | "mock"

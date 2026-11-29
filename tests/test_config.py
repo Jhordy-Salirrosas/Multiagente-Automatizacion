@@ -12,12 +12,13 @@ import config
 
 def test_gemini_defaults():
     env = {key: value for key, value in os.environ.items() if not key.startswith("LLM_")}
+    env["PYTHON_DOTENV_DISABLED"] = "1"
     result = subprocess.run(
         [sys.executable, "-c", "import json, config; print(json.dumps([config.LLM_PROVIDER, config.LLM_MODEL, config.LLM_API_BASE]))"],
         env=env, check=True, text=True, capture_output=True,
     )
     assert json.loads(result.stdout) == [
-        "gemini", "gemini-2.0-flash",
+        "gemini", "gemini-3.8-flash",
         "https://generativelanguage.googleapis.com/v1beta/openai/",
     ]
 
@@ -32,7 +33,7 @@ def test_llm_disabled_without_real_mode_and_key(monkeypatch, mode, key):
 
 
 @pytest.mark.parametrize("provider,model,base", [
-    ("gemini", "gemini-2.0-flash", "https://generativelanguage.googleapis.com/v1beta/openai/"),
+    ("gemini", "gemini-3.8-flash", "https://generativelanguage.googleapis.com/v1beta/openai/"),
     ("openai", "gpt-4o-mini", "https://api.openai.com/v1"),
     ("deepseek", "deepseek-chat", "https://api.deepseek.com"),
 ])

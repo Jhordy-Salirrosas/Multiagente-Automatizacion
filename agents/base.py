@@ -95,6 +95,7 @@ class BaseAgent:
             return
         try:
             from langchain_core.prompts import ChatPromptTemplate
+            from langchain_core.messages import SystemMessage
             from langchain_core.output_parsers import StrOutputParser
 
             llm = get_langchain_llm(temperature=0.3, max_tokens=1024)
@@ -104,7 +105,7 @@ class BaseAgent:
 
             # ► Cadena LCEL: prompt → llm → parser
             prompt_template = ChatPromptTemplate.from_messages([
-                ("system", self.system_prompt),
+                SystemMessage(content=self.system_prompt),
                 ("human", "{prompt}"),
             ])
             self._chain = prompt_template | llm | StrOutputParser()

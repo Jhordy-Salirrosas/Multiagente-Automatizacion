@@ -138,7 +138,7 @@ Antes de iniciar, completar la clave en `.env` o seleccionar `EXECUTION_MODE=moc
 ```dotenv
 EXECUTION_MODE=real
 LLM_PROVIDER=gemini
-LLM_MODEL=gemini-2.0-flash
+LLM_MODEL=gemini-3.8-flash
 LLM_API_BASE=https://generativelanguage.googleapis.com/v1beta/openai/
 LLM_API_KEY=PEGA_TU_CLAVE_AQUI
 ```
@@ -167,7 +167,7 @@ pytest tests/ -v
 EXECUTION_MODE=mock LLM_API_KEY= python main.py --demo
 ```
 
-La suite contiene **53 pruebas** y se ejecuta sin credenciales de proveedores. Cubre validación de pedidos, precios, contratos MCP, estado compartido, presupuestos, aprobación humana, flujo de materiales, configuración de clientes compatibles y aviso mock en Streamlit. GitHub Actions ejecuta la misma suite en Python 3.11 en cada push y pull request.
+La suite contiene **54 pruebas** y se ejecuta sin credenciales de proveedores. Cubre validación de pedidos, precios, contratos MCP, estado compartido, presupuestos, aprobación humana, flujo de materiales, configuración de clientes compatibles y aviso mock en Streamlit. GitHub Actions ejecuta la misma suite en Python 3.11 en cada push y pull request.
 
 Solo se versionan los catálogos semilla `price_table.json`, `valid_garments.json`, `materials_catalog.json` y `suppliers.json`. Las bases SQLite, comprobantes, correos, notificaciones, métricas e índices RAG generados quedan fuera de Git y se crean durante la ejecución.
 
