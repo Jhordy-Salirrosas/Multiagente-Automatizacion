@@ -49,3 +49,12 @@ htmlcov/
 # Project specific
 error.txt
 *.log
+
+# Datos generados en ejecución
+*.db
+*.db-*
+data/emails_generados/
+data/comprobantes/
+data/notificaciones_produccion/
+data/metrics.jsonl
+rag/.chroma_db/
