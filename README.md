@@ -1,6 +1,6 @@
 # 🧵 Fábrica de Ropa — Sistema Multiagente
 
-[![CI](https://github.com/Jhordy-Salirrosas/Multiagente-Automatizacion/actions/workflows/ci.yml/badge.svg?branch=mejora%2Frepo-v2-gemini)](https://github.com/Jhordy-Salirrosas/Multiagente-Automatizacion/actions/workflows/ci.yml)
+[![CI](https://github.com/Jhordy-Salirrosas/Multiagente-Automatizacion/actions/workflows/ci.yml/badge.svg)](https://github.com/Jhordy-Salirrosas/Multiagente-Automatizacion/actions/workflows/ci.yml)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![LangChain](https://img.shields.io/badge/LangChain-LCEL-1C3C3C)](https://python.langchain.com/)
 [![LangGraph](https://img.shields.io/badge/LangGraph-flujos-1C3C3C)](https://langchain-ai.github.io/langgraph/)
